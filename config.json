@@ -1,0 +1,30 @@
+{
+  "version": "2.1-alpha",
+  "token": "ODU5MTk2ODQ4NDYzNjc1NDIz.G5XNbU.FB5BxB3t1hNZgKDCB78LNUBHzM6zchV8GAWSeQ",
+  "tokendev": "MTA3MTg3NjM3NDExMDk0MTI0NQ.GEA9wV.-B0p-bXRpdixzpzNOy_rnCbatZKKPcf4Y9vQm4",
+  "mongodb": "mongodb+srv://botacces:4b6fOahJSwfzpRrg@cluster0.3nwh56f.mongodb.net/?retryWrites=true&w=majority",
+  "ownerName": "Crêpes Sauvages#3725",
+  "ownerId": "562667788645171201",
+
+  "openia": {
+    "key": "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"
+  },
+
+  "spotifyClientID": "638d266339e546deab8fdb48cca9585e",
+  "spotifySecret": "583b128a81bc4ed7b1f5ad7185dc3c52",
+
+  "nodes": [
+    {
+      "id": "main",
+      "host": "lavalink2.botsuniversity.ml",
+      "port": 443,
+      "password": "mathiscool",
+      "retryAmount": 15,
+      "retryDelay": 6000,
+      "secure": true
+    }
+  ],
+
+  "license": "75179619-b89d-44ed-9a1e-20f65f4c8484"
+
+}
